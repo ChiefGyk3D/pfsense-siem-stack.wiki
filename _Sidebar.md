@@ -76,5 +76,6 @@
 - [Roadmap](Roadmap)
 - [Changelog](Changelog)
 - [Contributing](Contributing)
+- [Security policy](Security-Policy)
 - [Archived Material](Archived-Material)
 </details>
