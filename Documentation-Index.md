@@ -97,6 +97,8 @@ Grafana panels depend on the rest of this repo.
   Cron-package job that fixes it
 - **[Traffic Shaping Guide](Traffic-Shaping-Guide)** — limiters, CoDel and
   weighted queues for streaming/gaming/VoIP alongside bulk traffic
+- **[Optimizing traffic shaping on a gigabit cable line](Shaping-Optimization-Notes)** —
+  measured lessons: ACK starvation, queue sizes, mask direction, failover links, the class design that worked
 - **[Hardware Requirements](Hardware-Requirements)** — sizing pfSense for
   IDS/IPS (and the SIEM server), and why SD cards will ruin your day
 - **[CrowdSec (exploratory)](CrowdSec-Exploratory-Notes)** — notes toward a CrowdSec

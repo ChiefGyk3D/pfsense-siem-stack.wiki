@@ -60,6 +60,7 @@ you have none.
 - [Upgrading pfSense](Upgrading-pfSense) ⭐ — general checklist, the 2.9.0 specifics, what survives and what does not.
 - [Filterlog Stops After Rotation](Filterlog-Stops-After-Rotation) — firewall and pfBlockerNG logging silently stopping, and the Cron job that fixes it.
 - [Traffic Shaping Guide](Traffic-Shaping-Guide) — limiters, CoDel and weighted queues for streaming, gaming and VoIP.
+- [Shaping Optimization Notes](Shaping-Optimization-Notes) — measured lessons from a 1 Gbit/s cable line: what actually moved throughput and latency.
 - [Hardware Requirements](Hardware-Requirements) — sizing pfSense for IDS/IPS, and why SD cards will ruin your day.
 - [CrowdSec (exploratory)](CrowdSec-Exploratory-Notes) — design notes, not part of the stack yet.
 

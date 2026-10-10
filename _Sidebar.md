@@ -26,6 +26,7 @@
 - [Upgrading pfSense](Upgrading-pfSense) ⭐
 - [Filterlog Stops After Rotation](Filterlog-Stops-After-Rotation)
 - [Traffic Shaping Guide](Traffic-Shaping-Guide)
+- [Shaping Optimization Notes](Shaping-Optimization-Notes)
 - [CrowdSec (exploratory)](CrowdSec-Exploratory-Notes)
 
 **SIEM: deploy**
