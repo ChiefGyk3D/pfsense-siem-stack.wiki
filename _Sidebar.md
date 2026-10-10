@@ -27,6 +27,7 @@
 - [Filterlog Stops After Rotation](Filterlog-Stops-After-Rotation)
 - [Traffic Shaping Guide](Traffic-Shaping-Guide)
 - [Shaping Optimization Notes](Shaping-Optimization-Notes)
+- [October 2026 Tuning Results](October-2026-Tuning-Results)
 - [CrowdSec (exploratory)](CrowdSec-Exploratory-Notes)
 
 **SIEM: deploy**
